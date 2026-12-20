@@ -8,14 +8,6 @@ AI Engineer at HapiVet AI, Hyderabad. I build agentic systems, clinic data migra
 - **Billing reliability**: property-based and model-based regression tests for invoices, estimates and payments.
 - **Agentic workflows**: LangGraph multi-agent systems, RAG and MCP.
 
-## Projects
-
-| Project | What it does | Built with |
-|---|---|---|
-| Human digital twin for heart monitoring: [backend](https://github.com/harsha3733/heart_monitor_back-end), [frontend](https://github.com/harsha3733/heart_monitor_front-end) | Tracks live health readings, flags anomalies and predicts heart disease risk with an ensemble of ML models | Python, FastAPI, React |
-| [Image caption generator](https://github.com/harsha3733/ImageCaptionGenerator) | Writes a caption for a photo with an InceptionV3 encoder and an LSTM decoder | TensorFlow, Keras |
-| Patient records APIs: [PostgreSQL](https://github.com/harsha3733/FastAPI-Neon-SQL-), [MongoDB](https://github.com/harsha3733/Integrating-FastAPI-and-MongoDb) | Two async REST APIs with validation, sorting and automatic BMI calculation | FastAPI, SQLAlchemy, Motor |
-
 ## Skills
 
 - **Languages**: Python, TypeScript, C++, SQL
